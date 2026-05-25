@@ -1,0 +1,21 @@
+# Maven compile files
+target/
+
+# IDE specific files
+.idea/
+*.iml
+*.iws
+*.ipr
+.settings/
+.project
+.classpath
+.factorypath
+
+# OS files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Logs directory
+logs/
+*.log
